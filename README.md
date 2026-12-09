@@ -1,6 +1,5 @@
 aase
 a
-s
 
 # AI-Based Resume Generator
 
