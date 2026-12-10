@@ -1,4 +1,4 @@
-,kj
+,
 
 # AI-Based Resume Generator
 
