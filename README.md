@@ -1,4 +1,3 @@
-a
 
 
 # AI-Based Resume Generator
